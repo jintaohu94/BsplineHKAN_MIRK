@@ -52,7 +52,7 @@ plt.show()
 [BKAN.py](BKAN.py) 中的 `SplineLinearLayer` 构成向量场 $f_\theta$。给定相邻观测 $y_n$、$y_{n+1}$ 和步长 $h$，[RKBucther.py](RKBucther.py) 的 `net_Y` 计算中点残差
 
 $$
-r_n = y_{n+1} - y_n - h f_\theta\!\left(\frac{y_n + y_{n+1}}{2}\right).
+r_n = y_{n+1} - y_n - h f_\theta\left(\frac{y_n + y_{n+1}}{2}\right).
 $$
 
 训练时最小化残差各分量的均方值，无需提供导数标签。带 `_IMDE` 的笔记本使用 [IMDE.py](IMDE.py) 计算雅可比矩阵、海森矩阵及相应的修正项。
