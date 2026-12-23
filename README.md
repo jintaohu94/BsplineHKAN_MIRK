@@ -49,7 +49,7 @@ plt.show()
 
 ## 训练目标
 
-[BKAN.py](BKAN.py) 中的 `SplineLinearLayer` 构成向量场 $f_\theta$。给定相邻观测 $y_n$、$y_{n+1}$ 和步长 $h$，[RKBucther.py](RKBucther.py) 的 `net_Y` 计算中点残差
+[BKAN.py](BKAN.py) 中的 `SplineLinearLayer` 用来构建向量场 $f_\theta$。给定步长 $h$ 和相邻的两个观测状态 $y_n$ 与 $y_{n+1}$，[RKBucther.py](RKBucther.py) 的 `net_Y` 计算中点残差
 
 $$
 r_n = y_{n+1} - y_n - h f_\theta\left(\frac{y_n + y_{n+1}}{2}\right).
