@@ -1,0 +1,24 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+.env
+.conda/
+.pytest_cache/
+# Local runs
+figures/
+results/
+runs/
+checkpoints/
+*.pt
+*.pth
+*.npy
+*.npz
+!docs/initial_splines.npz
+*.log
+# Local editors
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
